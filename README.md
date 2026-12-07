@@ -4,10 +4,10 @@
 
 **In-Browser Machine Learning Training, Evaluation & Real-Time Inference Studio**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-neurascan--ml--abhay.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://neurascan-ml-abhay.netlify.app)
 [![Machine Learning](https://img.shields.io/badge/AI_%2F_ML-Client_Side-A78BFA?style=for-the-badge)](#)
 [![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![Netlify Ready](https://img.shields.io/badge/Netlify-Ready-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://www.netlify.com/)
 
 [Algorithms](#-implemented-algorithms) • [Interactive Studio](#-interactive-studio) • [Project Structure](#-project-structure) • [Run Locally](#-run-locally)
 
